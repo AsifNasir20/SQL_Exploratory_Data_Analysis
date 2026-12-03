@@ -1,4 +1,3 @@
-# SQL_Exploratory_Data_Analysis
 # 📊 Sales Data Analysis | Exploratory Data Analysis (EDA) with SQL
 
 ## 📌 Project Overview
@@ -48,6 +47,7 @@ The analysis uses the `DataWarehouseAnalytics` database, which contains three ta
 - Identify the oldest and youngest customers based on birthdates.
 
 ### 4. Measures Exploration
+
 Calculate important business metrics, including:
 
 - Total Sales
@@ -61,6 +61,7 @@ Calculate important business metrics, including:
 Also, practise combining multiple business metrics into a single result using `UNION ALL`.
 
 ### 5. Magnitude Analysis
+
 Analyse business performance across different dimensions:
 
 - Customer distribution by country.
@@ -72,6 +73,7 @@ Analyse business performance across different dimensions:
 - Distribution of sold quantities across countries.
 
 ### 6. Ranking Analysis
+
 Identify top and bottom performers through ranking techniques:
 
 - Top 5 products by revenue.
@@ -80,6 +82,28 @@ Identify top and bottom performers through ranking techniques:
 - Top 10 customers by revenue.
 - 3 customers with the fewest orders.
 - Rank products based on revenue using `ROW_NUMBER()`.
+
+## 🖼️ SQL Query Showcase
+
+The following screenshots demonstrate selected SQL queries and their outputs from the exploratory analysis.
+
+### 1. Database Exploration
+
+<p align="center">
+  <img src="images/Query_1.png" width="100%" alt="SQL Database Exploration"/>
+</p>
+
+### 2. Measures Exploration
+
+<p align="center">
+  <img src="images/Query_2.png" width="100%" alt="SQL Measures Exploration"/>
+</p>
+
+### 3. Window Function
+
+<p align="center">
+  <img src="images/Query_3.png" width="100%" alt="SQL Window Function Analysis"/>
+</p>
 
 ## 🛠️ Tools & Technologies
 
@@ -100,7 +124,7 @@ Identify top and bottom performers through ranking techniques:
 | Date Functions | GETDATE(), DATEDIFF() |
 | Ranking | TOP, ROW_NUMBER() |
 | Database Metadata | INFORMATION_SCHEMA |
-
+| Window Functions | OVER, PARTITION BY, ORDER BY |
 
 ## 📚 Key Takeaways
 
@@ -117,6 +141,15 @@ I believe consistent practice and sharing knowledge are important parts of becom
 This project represents my hands-on SQL practice, where I explore data, experiment with different SQL techniques, and document my learning journey.
 
 More analytical projects and learning experiences will be added as I continue developing my skills.
+
+## 📬 Connect with Me
+
+**Asif Hossain Nasir**  
+Data Analyst | Power BI | SQL | Advanced Excel
+
+- **GitHub:** [AsifNasir20](https://github.com/AsifNasir20)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir/)
+- **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
 
 ---
 
